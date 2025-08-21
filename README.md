@@ -36,7 +36,7 @@ A sleek and minimal **React** project that displays dynamic document cards with 
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/docs-project.git
+https://github.com/haiderali0509/react-docs-app-with-cards.git
 cd docs-project
 npm install
 npm start
